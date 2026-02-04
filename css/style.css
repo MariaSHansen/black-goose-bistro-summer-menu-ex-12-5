@@ -33,5 +33,12 @@ dt strong { color: tomato; }
   color: gray;
 }
 
+.label {
+  font-variant: small-caps;
+  font-style: normal;
+}
 
-
+p.warning, sup {
+  font-size: small;
+  color: tomato;
+}
