@@ -22,10 +22,8 @@ strong {
     font-style: italic;
 }
 
-strong { 
-  font-style: italic; 
-  color: tomato; 
-}
+dt strong { color: tomato; }
+
 
 
 
